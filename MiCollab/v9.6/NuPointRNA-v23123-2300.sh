@@ -69,7 +69,7 @@ rebuldRedundancyFile() {
     else
 		printf "$FILE does not exist.\n"
 	    while true; do
-		    read -p "Do you still wan to run activatecfg? (y/n)" yn
+		    read -p "Do you still want to run activatecfg? (y/n)" yn
 			case $yn in
 				[Yy]* ) activatecfgCmd; break;;
 				[Nn]* ) exit;;
